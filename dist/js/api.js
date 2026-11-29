@@ -15,7 +15,7 @@ export async function api(path, { method = 'GET', body } = {}) {
       body: body === undefined ? undefined : JSON.stringify(body)
     });
   } catch {
-    throw new Error('Vellum est injoignable. Vérifiez votre connexion et réessayez.');
+    throw new Error('Queen Cars est injoignable. Vérifiez votre connexion et réessayez.');
   }
   const data = response.status === 204 ? null : await response.json().catch(() => null);
   if (!response.ok) {

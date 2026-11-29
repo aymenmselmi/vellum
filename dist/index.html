@@ -4,17 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f5f3ed">
-  <meta name="description" content="Une collection de véhicules choisis avec soin. Découvrez Vellum et préparez votre prochaine escapade en Tunisie.">
-  <title>Vellum — L’art de s’évader.</title>
+  <meta name="description" content="Une collection de véhicules choisis avec soin. Découvrez Queen Cars et préparez votre prochaine escapade en Tunisie.">
+  <title>Queen Cars — L’art de s’évader.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="module" src="app.js"></script>
+  <link rel="icon" type="image/png" href="assets/queen-cars-logo-transparent.png">
 </head>
 <body>
   <header class="header">
-    <a class="brand" href="#collection" aria-label="Accueil Vellum"><span class="brand-mark">V</span><span>VELLUM<span class="brand-sub">L’ART DU VOYAGE</span></span></a>
+    <a class="brand" href="#collection" aria-label="Accueil Queen Cars"><img class="brand-logo" src="assets/queen-cars-logo-transparent.png" alt="Queen Cars" width="112" height="54"></a>
     <nav class="main-nav" aria-label="Navigation principale">
       <a href="#collection" data-nav="collection">La collection</a>
       <a href="#rentals" data-nav="rentals">Mes locations <span class="nav-dot" id="rental-dot" hidden></span></a>
@@ -26,7 +27,7 @@
   <main id="main-content">
     <section id="collection-view" class="view">
       <section class="hero">
-        <div class="hero-copy"><p class="eyebrow"><span class="short-line"></span> UNE COLLECTION. UNE DESTINATION. UNE ÉMOTION.</p><h1>L’art de<br><em>s’évader.</em></h1><p class="hero-description">Des voitures d’exception. Des voyages en toute simplicité.<br>Une collection choisie avec soin, au gré de vos envies.</p><a class="button dark" href="#fleet">Trouvez votre voiture <span>↗</span></a><div class="hero-bottom"><span class="mini-seal">V</span><p>Choisies avec exigence.<br>Livrées avec soin.</p><span class="since">DEPUIS 2017<br>TUNIS, TUNISIE</span></div></div>
+        <div class="hero-copy"><p class="eyebrow"><span class="short-line"></span> UNE COLLECTION. UNE DESTINATION. UNE ÉMOTION.</p><h1>L’art de<br><em>s’évader.</em></h1><p class="hero-description">Des voitures d’exception. Des voyages en toute simplicité.<br>Une collection choisie avec soin, au gré de vos envies.</p><a class="button dark" href="#fleet">Trouvez votre voiture <span>↗</span></a><div class="hero-bottom"><img class="brand-seal" src="assets/queen-cars-logo-transparent.png" alt="Queen Cars" width="72" height="35"><p>Choisies avec exigence.<br>Livrées avec soin.</p><span class="since">DEPUIS 2017<br>TUNIS, TUNISIE</span></div></div>
         <div class="hero-image"><img src="assets/hero.jpg" alt="Une Porsche Panamera noire sur la route" fetchpriority="high"><div class="hero-image-shade"></div><span class="image-label">LA ROUTE VOUS ATTEND.</span><div class="image-caption"><div><span class="eyebrow">À L’HONNEUR / 01</span><h2>Porsche Panamera</h2></div><a href="#fleet" aria-label="Découvrir la collection" class="round-link">↗</a></div><span class="image-coordinate">36°48′ N &nbsp; 10°10′ E</span></div>
       </section>
       <div class="trust-strip"><span><i data-icon="check"></i> Des véhicules choisis avec soin</span><span><i data-icon="key"></i> Une remise en main propre</span><span><i data-icon="shield"></i> Des tarifs clairs, sans surprise</span><span><i data-icon="support"></i> À vos côtés à chaque étape</span></div>
@@ -35,14 +36,14 @@
         <div class="filter-row"><div class="category-tabs" role="group" aria-label="Filtrer les véhicules par catégorie"><button class="active" data-category="all">Tous les véhicules</button><button data-category="Sedan">Berlines</button><button data-category="SUV">SUV</button><button data-category="Sport">Sport et prestige</button><button data-category="Compact">Citadines</button></div><div class="results-sort"><span id="result-count">6 véhicules à découvrir</span><select id="sort-cars" aria-label="Trier la collection"><option value="curated">Notre sélection</option><option value="price-asc">Prix croissant</option><option value="price-desc">Prix décroissant</option></select></div></div>
         <div id="car-grid" class="car-grid"></div><div class="collection-note"><span>Un peu plus de liberté, un peu moins d’ordinaire.</span><span>VOTRE PROCHAIN VOYAGE COMMENCE ICI <span class="long-arrow">↗</span></span></div>
       </section>
-      <section class="approach-banner"><span class="eyebrow">L’ESPRIT VELLUM</span><h2>Plus qu’une location.<br><em>Un beau départ.</em></h2><div><p>La bonne voiture change le voyage. Nous prenons soin des détails pour que vous profitiez pleinement de la route.</p><a class="text-link" href="#about">Découvrez notre histoire <span>↗</span></a></div></section>
+      <section class="approach-banner"><span class="eyebrow">L’ESPRIT QUEEN CARS</span><h2>Plus qu’une location.<br><em>Un beau départ.</em></h2><div><p>La bonne voiture change le voyage. Nous prenons soin des détails pour que vous profitiez pleinement de la route.</p><a class="text-link" href="#about">Découvrez notre histoire <span>↗</span></a></div></section>
     </section>
     <section id="rentals-view" class="view inner-page" hidden></section>
-    <section id="about-view" class="view inner-page" hidden><p class="eyebrow">LE SOIN DU DÉTAIL, DÈS LE DÉPART</p><h1>De belles voitures.<br><em>De beaux voyages.</em></h1><p class="intro-text">Chez Vellum, une conviction nous anime : louer une voiture doit être aussi agréable que la conduire. Depuis 2017, nous privilégions une approche attentive, personnelle et tout simplement agréable.</p><div class="approach-grid"><article><span>01 /</span><h2>Choisies avec soin.</h2><p>De la citadine à la voiture plaisir pour le week-end, chaque véhicule a sa place dans notre collection.</p></article><article><span>02 /</span><h2>En toute simplicité.</h2><p>Choisissez vos dates, réservez votre voiture et retrouvez-nous à Tunis, La Marsa ou Sousse pour une remise en main propre.</p></article><article><span>03 /</span><h2>À vos côtés sur la route.</h2><p>Des tarifs journaliers transparents, un récapitulatif clair et une équipe attentive à chaque étape de votre voyage.</p></article></div><a class="button dark" href="#collection">Découvrir la collection <span>↗</span></a></section>
+    <section id="about-view" class="view inner-page" hidden><p class="eyebrow">LE SOIN DU DÉTAIL, DÈS LE DÉPART</p><h1>De belles voitures.<br><em>De beaux voyages.</em></h1><p class="intro-text">Chez Queen Cars, une conviction nous anime : louer une voiture doit être aussi agréable que la conduire. Depuis 2017, nous privilégions une approche attentive, personnelle et tout simplement agréable.</p><div class="approach-grid"><article><span>01 /</span><h2>Choisies avec soin.</h2><p>De la citadine à la voiture plaisir pour le week-end, chaque véhicule a sa place dans notre collection.</p></article><article><span>02 /</span><h2>En toute simplicité.</h2><p>Choisissez vos dates, réservez votre voiture et retrouvez-nous à Tunis, La Marsa ou Sousse pour une remise en main propre.</p></article><article><span>03 /</span><h2>À vos côtés sur la route.</h2><p>Des tarifs journaliers transparents, un récapitulatif clair et une équipe attentive à chaque étape de votre voyage.</p></article></div><a class="button dark" href="#collection">Découvrir la collection <span>↗</span></a></section>
     <section id="admin-view" class="view inner-page" hidden></section>
   </main>
 
-  <footer class="footer"><a class="brand" href="#collection"><span class="brand-mark">V</span><span>VELLUM</span></a><span>Le voyage, avec soin.</span><div><a href="#about">Notre approche</a><button id="admin-link" class="footer-link">Administration ↗</button><span>© <span id="year"></span> Vellum</span></div></footer>
+  <footer class="footer"><a class="brand" href="#collection" aria-label="Accueil Queen Cars"><img class="brand-logo" src="assets/queen-cars-logo-transparent.png" alt="Queen Cars" width="112" height="54"></a><span>Le voyage, avec soin.</span><div><a href="#about">Notre approche</a><button id="admin-link" class="footer-link">Administration ↗</button><span>© <span id="year"></span> Queen Cars</span></div></footer>
   <dialog id="modal" aria-labelledby="modal-title"><div id="modal-content"></div></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </body>

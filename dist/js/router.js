@@ -17,6 +17,6 @@ export function route() {
   document.querySelectorAll('.view').forEach(el=>el.hidden = el.id!==`${view}-view`);
   document.querySelectorAll('[data-nav]').forEach(el=>el.classList.toggle('active',el.dataset.nav===view));
   if(view==='rentals') renderRentals(); if(view==='admin') renderAdmin(); if(view==='collection') renderCars();
-  updateHeader(); document.title = `Vellum — ${view==='collection'?'L’art de s’évader.':view==='admin'?'Administration':view==='rentals'?'Mes locations':'Notre approche'}`;
+  updateHeader(); document.title = `Queen Cars — ${view==='collection'?'L’art de s’évader.':view==='admin'?'Administration':view==='rentals'?'Mes locations':'Notre approche'}`;
   if(page==='fleet') requestAnimationFrame(()=>$('#fleet').scrollIntoView({behavior:'smooth'})); else window.scrollTo({top:0,behavior:'instant'});
 }
